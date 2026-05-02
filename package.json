@@ -1,0 +1,9 @@
+{
+  "name": "clinica-imunosaude",
+  "version": "1.0.0",
+  "description": "Plataforma de vacinação farmacêutica especializada",
+  "main": "index.html",
+  "dependencies": {
+    "toastify-js": "^1.12.0"
+  }
+}
